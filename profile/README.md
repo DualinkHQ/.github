@@ -1,6 +1,6 @@
-# Dualink
+[![Dualink • Stream your 3DS and control your PC • Free and open source](https://raw.githubusercontent.com/DualinkHQ/.github/main/profile/dualink.png)](https://dualink.riyo.me/)
 
-**Free and open source** · [English](https://github.com/DualinkHQ/Dualink#readme) · [日本語](https://github.com/DualinkHQ/Dualink/blob/main/README.ja.md) · [한국어](https://github.com/DualinkHQ/Dualink/blob/main/README.ko.md) · [简体中文](https://github.com/DualinkHQ/Dualink/blob/main/README.zh-CN.md) · [繁體中文](https://github.com/DualinkHQ/Dualink/blob/main/README.zh-TW.md)
+[English](https://github.com/DualinkHQ/Dualink#readme) · [日本語](https://github.com/DualinkHQ/Dualink/blob/main/README.ja.md) · [한국어](https://github.com/DualinkHQ/Dualink/blob/main/README.ko.md) · [简体中文](https://github.com/DualinkHQ/Dualink/blob/main/README.zh-CN.md) · [繁體中文](https://github.com/DualinkHQ/Dualink/blob/main/README.zh-TW.md)
 
 Stream both screens of a Nintendo 3DS to your PC, or use the handheld as a wireless touchpad and controller. Dualink runs on your local network. You can play without an account or subscription.
 
