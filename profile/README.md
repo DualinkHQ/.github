@@ -1,4 +1,4 @@
-[![Dualink • Stream your 3DS and control your PC • Free and open source](https://raw.githubusercontent.com/DualinkHQ/.github/main/profile/dualink.png)](https://dualink.riyo.me/)
+[![Dualink • Stream your 3DS and control your PC • Free and open source](https://raw.githubusercontent.com/DualinkHQ/.github/main/profile/dualink-banner.png)](https://dualink.riyo.me/)
 
 [English](https://github.com/DualinkHQ/Dualink#readme) · [日本語](https://github.com/DualinkHQ/Dualink/blob/main/README.ja.md) · [한국어](https://github.com/DualinkHQ/Dualink/blob/main/README.ko.md) · [简体中文](https://github.com/DualinkHQ/Dualink/blob/main/README.zh-CN.md) · [繁體中文](https://github.com/DualinkHQ/Dualink/blob/main/README.zh-TW.md)
 
