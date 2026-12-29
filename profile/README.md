@@ -10,7 +10,7 @@ Stream both screens of a Nintendo 3DS to your PC, or use the handheld as a wirel
 
 Install Dualink on a Windows PC and a 3DS that can run homebrew. Connect both to the same trusted network.
 
-- Choose **[Play on PC](https://dualink.riyo.me/setup/#viewer)** on your 3DS. Start a game from the HOME Menu, then choose **Play on PC** on your computer.
+- Choose **[Play on PC](https://dualink.riyo.me/setup/#viewer)** on your 3DS. Start a game from the HOME Menu, then choose **3DS Mirroring** on your computer.
 - **[Control PC](https://dualink.riyo.me/setup/#remote)** pairs your devices with a four-digit PIN. Use the touch screen to move the pointer, map buttons to keys or transfer files to the SD card.
 
 Found a problem? [Open an issue](https://github.com/DualinkHQ/Dualink/issues) with your console model, operating system and Dualink version.
